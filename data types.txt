@@ -1,0 +1,45 @@
+public class Main{
+    public static void main (String[]args){
+        
+    boolean state = false;
+    
+    char grade = 'A';
+    
+    byte smallNumber = 100;
+    
+    short mediumNumber = 5000;
+    
+    int myNumber  = 100000;
+    
+    long bigNumber = 1000000000;
+    
+    float bigDecimalNumber = 3.050000000000003f;
+    
+    String str = "Aarish";
+    
+    
+    System.out.println("boolean: " + state);
+    System.out.println("char: " +grade);
+    System.out.println("byte: " +smallNumber);
+    System.out.println("short: " + mediumNumber);
+    System.out.println("int: " + myNumber);
+    System.out.println("long: " +bigNumber);
+    System.out.println("float: " +bigDecimalNumber);
+    System.out.println("String: " +str);
+    
+    }
+    
+}
+
+
+
+boolean: false
+char: A
+byte: 100
+short: 5000
+int: 100000
+long: 1000000000
+float: 3.05
+String: Aarish
+
+=== Code Execution Successful ===
